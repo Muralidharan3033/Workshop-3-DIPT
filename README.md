@@ -1,8 +1,7 @@
 # WORKSHOP 3-Canny Edge Detection
 
-**Name:** MURALIDHARAN M
-
-**Register Number:** 212223040120
+# Name : MURALIDHARAN M
+# Reg No : 212223040120
 
 ## Aim
 
